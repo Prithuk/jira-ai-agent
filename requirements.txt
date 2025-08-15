@@ -1,0 +1,10 @@
+streamlit
+requests
+transformers
+langchain
+langchain-community
+langchain-google-vertexai
+google-cloud-aiplatform
+faiss-cpu
+sentence-transformers
+python-dotenv
